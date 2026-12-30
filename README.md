@@ -44,7 +44,6 @@ Você foi contratado para responder às perguntas do time de negócios da empres
 ## 6.0 Machine Learning Model Applied
 **XGBoost Regressor**
 ## 7.0 Machine Learning Performance
-![](img/metrics.jpg)
 ## 8.0 Business Results
 ## 9.0 Conclusions
 ## 10.0 Leassons Learned
